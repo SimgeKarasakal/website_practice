@@ -1,0 +1,142 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  height: 100vh;
+}
+
+body {
+  background-image: url("../images/background.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  height: 100%;
+}
+
+.header {
+  align-items: center;
+  display: flex;
+  justify-content: space-between;
+  background-color: antiquewhite;
+  padding: 24px;
+}
+
+
+.logo img {
+  height: auto;
+  width: 30%;
+}
+
+.hamburger {
+  display: flex;
+  justify-content: right;
+}
+
+.hamburger img {
+  height: auto;
+  width: 10%;
+}
+
+.main {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.main-container {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.main-title {
+  text-align: center;
+}
+
+.description-main {
+  text-align: center;
+}
+
+.button-adopt {
+  background-color: bisque;
+  height: auto;
+  padding: 16px;
+  width: 50%;
+  text-align: center;
+}
+
+.cat-breeds {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.cat {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  min-height: 250px;
+  padding: 8px;
+  background-color: aliceblue;
+  margin: 24px;
+  text-align: center;
+}
+
+.cat-description {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.button-cat {
+  background-color: bisque;
+  padding: 6px;
+  height: auto;
+  width: 50%;
+  margin-bottom: 8px;
+}
+
+
+.cat img {
+  display: block;
+  border-radius: 50%;
+  height: auto;
+  width: 40%;
+}
+
+.footer {
+  background-color: aliceblue;
+  padding: 24px;
+  text-align: center;
+}
+
+@media screen and (min-width: 769px) {
+  .logo {
+    margin-left: 50px;
+  }
+
+  .hamburger {
+    margin-right: 50px;
+  }
+
+  .cat-breeds {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+
+  .cat {
+    max-width: 20%;
+  }
+
+
+  .button-adopt {
+    max-width: 20%;
+  }
+
+}
